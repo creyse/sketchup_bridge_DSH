@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="SketchUp bridge">
+  <rect width="64" height="64" rx="12" fill="#12243a"/>
+  <path d="M32 14 50 24v16L32 50 14 40V24z" fill="none" stroke="#f5a623" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 14v16m0 0 18-6M32 30 14 24m18 6v20" fill="none" stroke="#f5a623" stroke-width="2" stroke-linejoin="round" opacity="0.75"/>
+  <circle cx="32" cy="30" r="3" fill="#f5a623"/>
+</svg>

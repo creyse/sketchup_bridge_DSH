@@ -1,0 +1,7 @@
+{
+  "name": "sketchup-bridge",
+  "description": "Connect DeepSeek Harness to SketchUp 2026 via the sketchup-mcp2 MCP server.",
+  "version": "1.0.0",
+  "provider": "local",
+  "documentation": "README.md"
+}

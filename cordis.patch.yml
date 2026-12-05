@@ -1,0 +1,4 @@
+- insert:
+    - id: sketchup-bridge
+      name: '@local/sketchup-bridge'
+      config: {}

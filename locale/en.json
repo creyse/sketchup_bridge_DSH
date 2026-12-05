@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SketchUp bridge",
+    "description": "Connects the agent to a running SketchUp session, and through it to LayOut documents, over the sketchup-mcp2 MCP server.",
+    "detail": "docs/DETAIL.md"
+  }
+}

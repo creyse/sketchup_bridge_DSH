@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Мост в SketchUp",
+    "description": "Подключает агента к запущенной сессии SketchUp, а через неё к документам LayOut, через MCP-сервер sketchup-mcp2.",
+    "detail": "docs/DETAIL.md"
+  }
+}
